@@ -1,0 +1,14 @@
+{
+  "name": "Solis Dark",
+  "colors": {
+    "light": false,
+    "page": "#0A0A0B",
+    "page_elevated": "#111113",
+    "card": "#161618",
+    "component": "#1C1C1F",
+    "border": "#FFFFFF14",
+    "text": "#EDEDEF",
+    "text_secondary": "#8E8E96",
+    "accent": "#D9D9DD"
+  }
+}

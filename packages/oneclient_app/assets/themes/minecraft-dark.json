@@ -1,0 +1,19 @@
+{
+    "name":  "Minecraft Dark",
+    "radius_scale":  0,
+    "font":  "Minecraft",
+    "mono_font":  "Minecraft",
+    "pixel_font_size":  10,
+    "pixel_icons":  true,
+    "colors":  {
+                   "light":  false,
+                   "page":  "#0A0A0B",
+                   "page_elevated":  "#121214",
+                   "card":  "#161618",
+                   "component":  "#1E1E21",
+                   "border":  "#FFFFFF14",
+                   "text":  "#EDEDEF",
+                   "text_secondary":  "#8E8E96",
+                   "accent":  "#D9D9DD"
+               }
+}

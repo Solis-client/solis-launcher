@@ -1,0 +1,14 @@
+{
+  "name": "Solis Light",
+  "colors": {
+    "light": true,
+    "page": "#F2F2F3",
+    "page_elevated": "#FFFFFF",
+    "card": "#FFFFFF",
+    "component": "#E8E8EA",
+    "border": "#0000001A",
+    "text": "#141416",
+    "text_secondary": "#6B6B73",
+    "accent": "#2A2A2E"
+  }
+}
